@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\rq473f\Practice\Lesson Console application\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+855011663.index
+3193912032.index
